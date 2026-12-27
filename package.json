@@ -1,5 +1,5 @@
 {
-  "name": "github-help-wanted",
+  "name": "github-help-wanted", 
   "description": "website to help connect developers to open-source projects",
   "version": "0.0.0",
   "main": "dist/main.js",
